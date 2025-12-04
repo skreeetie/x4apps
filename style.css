@@ -414,24 +414,29 @@ header {
   box-sizing: border-box;
   width: calc(100% - 16px);
 }
-.--display-1920 {
+.--display-1440 {
   display: none;
 }
-.--display-1920-f {
+.--display-1440-f {
   display: none;
 }
-@media (min-width: 1920px) {
+@media (min-width: 900px) {
+  .swiper-wrapper {
+    justify-content: center;
+  }
+}
+@media (min-width: 1440px) {
   body {
     margin: 20px;
     background-image: url('./assets/bg-1920.jpg');
   }
-  .--hidden-1920 {
+  .--hidden-1440 {
     display: none;
   }
-  .--display-1920 {
+  .--display-1440 {
     display: block;
   }
-  .--display-1920-f {
+  .--display-1440-f {
     display: flex;
   }
   .nav-menu {
@@ -445,14 +450,15 @@ header {
     gap: 10px;
   }
   .title {
-    font-size: 384px;
+    font-size: 330px;
     padding: 36px;
     padding-bottom: 0;
   }
   .container-image {
     background-image: url('./assets/container-1920.png');
-    width: 801px;
-    height: 860px;
+    background-size: 574px 534px;
+    width: 574px;
+    height: 534px;
   }
   .container-points {
     display: flex;
@@ -462,17 +468,17 @@ header {
   .container-points--1 {
     position: absolute;
     left: -480px;
-    bottom: 20px;
+    bottom: -20px;
   }
   .container-points--2 {
     position: absolute;
-    left: 130px;
+    left: 85px;
     bottom: -130px;
   }
   .container-points--3 {
     position: absolute;
     right: -480px;
-    bottom: -50px;
+    bottom: -82px;
   }
   .container-point {
     background-image: url('./assets/line-to-right.svg');
@@ -483,6 +489,9 @@ header {
   }
   .container-point--right {
     background-image: url('./assets/line-to-left.svg');
+  }
+  .company-card {
+    transform: translateY(50px);
   }
   .container-image__shadow {
     background-image: url('./assets/shadow-1920.svg');
@@ -501,9 +510,10 @@ header {
     width: 410px;
   }
   .--right {
-    justify-content: end;
+    text-align: end;
   }
   .--flex-reverse {
+    justify-content: end;
     flex-direction: row-reverse;
   }
   .why-us {

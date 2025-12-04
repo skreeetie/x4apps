@@ -1,7 +1,7 @@
 let swiper;
 let init = false;
 const initSwiper = () => {
-  if (window.innerWidth < 1920) {
+  if (window.innerWidth < 1440) {
     if (!init) {
       swiper = new Swiper(".swiper", {
         pagination: {
